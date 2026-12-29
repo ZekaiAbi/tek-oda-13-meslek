@@ -6,7 +6,7 @@ Gri kutulardan başlayıp meslek meslek bitmiş bir oyun odasına dönüşen kü
 
 ![Odanın gri ve bitmiş hâli](Belge/oda.png)
 
-[ZekAI Abi](https://www.youtube.com/@ZekaiAbi) YouTube kanalındaki "Oyun Sektöründe Hangi İş Sana Göre?" videosunun projesi.
+[ZekAI Abi](https://www.youtube.com/@ZekaiAbi) YouTube kanalındaki ["Oyun Sektöründe Hangi İş Sana Göre?"](https://youtu.be/kkOc-Ii0aPs) videosunun projesi.
 
 ## Nasıl açarım?
 
